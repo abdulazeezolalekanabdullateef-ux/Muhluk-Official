@@ -32,3 +32,7 @@ This package adapts the existing MUHLUK Digital Solutions website to Vercel whil
 - The server-side service-role secret must be configured in Vercel before enquiries can be submitted.
 - This package has not yet been deployed or live-tested against your account. Automatic email notifications are not configured; payment verification remains manual.
 - This website uses the existing `customer-files` and `portfolio` storage buckets. Verify their current Storage policies and test uploads/downloads after deployment.
+
+
+### Supabase browser configuration
+The static homepage loads its Supabase URL and publishable/anon key from `/api/config`, using `SUPABASE_URL` and `SUPABASE_ANON_KEY` configured in Vercel. The service-role key is used only by server-side API functions and must never be exposed in browser code or committed to Git. After changing Vercel environment variables, redeploy the project.
