@@ -1,0 +1,6 @@
+{
+  "name": "muhluk-digital-solutions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MUHLUK Digital Solutions website for Vercel with existing Supabase backend"
+}
